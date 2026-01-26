@@ -1,0 +1,10 @@
+ck_outputs/
+data/dataset/urlqa*
+data/input_files/
+.DS_Store
+__pycache__/
+System/ckv3/ck_web/_web/screenshots/
+System/ckv3/ck_web/_web/DownloadedFiles
+data/dataset/
+System/ckv3/ck_web/_web/node_modules/
+
